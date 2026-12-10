@@ -46,5 +46,6 @@ fi
 
 cd
 mkdir -p Docs Pics Movies Music Downloads Projects
+git clone https://github.com/ops-hassansaeed/themes.git
 
 yay -S electron43
