@@ -46,3 +46,5 @@ fi
 
 cd
 mkdir -p Docs Pics Movies Music Downloads Projects
+
+yay -S electron43
