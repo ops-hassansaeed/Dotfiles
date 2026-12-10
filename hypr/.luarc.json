@@ -1,0 +1,9 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "workspace": {
+    "library": [
+      "/usr/share/hypr/stubs"
+    ]
+  }
+}
+

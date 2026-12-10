@@ -1,0 +1,68 @@
+/* Tokyo Night, flat and sharp (colours from Theme.qml)
+   Install to: ~/.config/gtk-4.0/gtk.css
+   Needs libadwaita 1.6+. Affects all GTK4/libadwaita apps. */
+
+:root {
+  --accent-bg-color: #7aa2f7;
+  --accent-fg-color: #1a1b26;
+  --accent-color: #7aa2f7;
+
+  --window-bg-color: #1a1b26;
+  --window-fg-color: #c0caf5;
+  --view-bg-color: #1a1b26;
+  --view-fg-color: #c0caf5;
+
+  --headerbar-bg-color: #24283b;
+  --headerbar-backdrop-color: #24283b;
+  --headerbar-fg-color: #c0caf5;
+
+  --sidebar-bg-color: #24283b;
+  --sidebar-backdrop-color: #24283b;
+  --sidebar-fg-color: #c0caf5;
+
+  --popover-bg-color: #24283b;
+  --popover-fg-color: #c0caf5;
+  --dialog-bg-color: #24283b;
+  --dialog-fg-color: #c0caf5;
+  --card-bg-color: #292e42;
+  --card-fg-color: #c0caf5;
+
+  --destructive-bg-color: #f7768e;
+  --destructive-fg-color: #1a1b26;
+  --error-bg-color: #f7768e;
+  --error-fg-color: #1a1b26;
+  --success-bg-color: #9ece6a;
+  --success-fg-color: #1a1b26;
+  --warning-bg-color: #e0af68;
+  --warning-fg-color: #1a1b26;
+}
+
+/* Sharp corners */
+window, popover > contents, button, entry,
+.card, menubutton > button, modelbutton,
+.navigation-sidebar > row,
+gridview > child, columnview row {
+  border-radius: 0;
+}
+
+/* Sidebar selection: solid accent */
+.navigation-sidebar > row:selected {
+  background-color: var(--accent-bg-color);
+  color: var(--accent-fg-color);
+}
+
+/* File selection in grid and list views */
+gridview > child:selected,
+columnview > listview > row:selected {
+  background-color: #292e42;
+  box-shadow: inset 0 0 0 1px #7aa2f7;
+}
+
+/* Sidebar hover: faint orange */
+.navigation-sidebar > row:hover:not(:selected) {
+  background-color: rgb(255 158 100 / 15%);
+}
+
+popover > contents {
+  border: 1px solid #292e42;
+}

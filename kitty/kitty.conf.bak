@@ -1,0 +1,10 @@
+
+font_family JetBrainsMono Nerd Font Mono
+font_size   13
+
+shell       zsh
+
+confirm_os_window_close 0
+window_padding_width    10
+
+include theme.conf
