@@ -30,7 +30,7 @@ yay -S --noconfirm --needed nautilus quickshell kitty tmux nvim zip unzip wl-cli
 
 yay -S --noconfirm --needed hyprshot hyprpicker fzf zoxide eza zsh bluetui wiremix impala yt-dlp btop mpv imv capitaine-cursors papirus-icon-theme
 
-yay -S --noconfirm --needed fastfetch bun ufw
+yay -S --noconfirm --needed fastfetch bun ufw udiskie
 
 yay -S --needed --noconfirm sddm qt6-declarative qt6-5compat qt6-svg \
   qt6-multimedia qt6-multimedia-ffmpeg gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly
