@@ -4,28 +4,28 @@ import Quickshell
 
 Singleton {
     // Surfaces
-    readonly property color bar:      Qt.rgba(0x0b/255, 0x0b/255, 0x0b/255, 0.6) // translucent bar background
-    readonly property color surface:  "#080808"   // opaque cards/panels
-    readonly property color overlay:  "#202329"   // selection, search fields, card borders
-    readonly property color muted:    "#5a5f6b"   // dim labels, placeholders
+    readonly property color bar:      Qt.rgba(0x1e/255, 0x12/255, 0x15/255, 0.6) // translucent bar background
+    readonly property color surface:  "#140c0e"   // opaque cards/panels
+    readonly property color overlay:  "#33202a"   // selection, search fields, card borders
+    readonly property color muted:    "#8a666d"   // dim labels, placeholders
 
     // Text
-    readonly property color text:     "#d7dae0"   // primary text
+    readonly property color text:     "#ecdadc"   // primary text
 
     // Workspaces
-    readonly property color accent:     "#8fb4de" // active workspace pill, highlights, cursor
-    readonly property color accentText: "#080808" // high-contrast text on top of accent
-    readonly property color inactive:   "#8d9199" // inactive workspace numbers
+    readonly property color accent:     "#f2677a" // active workspace pill, highlights, cursor
+    readonly property color accentText: "#140c0e" // high-contrast text on top of accent
+    readonly property color inactive:   "#b89a9f" // inactive workspace numbers
 
     // States
-    readonly property color hover:    "#f0894a"   // hovered buttons/elements
-    readonly property color red:      "#e5545a"   // alerts, DND, critical notifications
+    readonly property color hover:    "#ffb86b"   // hovered buttons/elements
+    readonly property color red:      "#ff4d4d"   // alerts, DND, critical notifications
 
     // Modules
-    readonly property color clock:    "#ecc46a"
-    readonly property color wifi:     "#5cd0e0"
-    readonly property color bt:       "#a67cf0"
-    readonly property color audio:    "#57d9a3"
+    readonly property color clock:    "#f5c26b"
+    readonly property color wifi:     "#6fd3e0"
+    readonly property color bt:       "#c79bf2"
+    readonly property color audio:    "#8fd694"
 
     // Font & Layout
     readonly property string fontName: "CaskaydiaMono Nerd Font Propo"

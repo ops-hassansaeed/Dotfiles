@@ -71,18 +71,24 @@ Scope {
     //   6. Papirus folders    -> ~/.local/share/icons/QS-Papirus-{A,B} (icon-sync.py)
     //   7. Obsidian snippet    -> ~/Docs/Brain/.obsidian/snippets/quickshell-theme.css (obsidian-sync.py)
     function apply(theme) {
-      if (!theme) return;
-        Quickshell.execDetached(["sh", "-c",
-            'T="$1/$2"; C="${XDG_CONFIG_HOME:-$HOME/.config}"; '
-            + 'if [ -f "$T/theme.conf" ]; then cp "$T/theme.conf" "$C/kitty/theme.conf" && pkill -USR1 kitty; fi; '
-            + 'if [ -f "$T/border.lua" ]; then cp "$T/border.lua" "$C/hypr/theme.lua" && hyprctl eval "$(cat "$C/hypr/theme.lua")"; fi; '
-            + 'cp "$T/Theme.qml" "$3" && "$C/tmux/colors.sh" "$3"; '
-            + 'python3 "$C/quickshell/switcher/vscodium-sync.py" "$3" "$C/kitty/theme.conf"; '
-            + 'python3 "$C/quickshell/switcher/gtk-sync.py" "$3"; '
-            + 'python3 "$C/quickshell/switcher/icon-sync.py" "$3"; '
-            + 'python3 "$C/quickshell/switcher/obsidian-sync.py" "$3" "$HOME/Docs/Brain"',
-            "sh", root.themesDir, theme.name, Quickshell.shellPath("Theme.qml")]);
-        root.open = false;
+    if (!theme) return;
+    Quickshell.execDetached(["sh", "-c",
+        'T="$1/$2"; C="${XDG_CONFIG_HOME:-$HOME/.config}"; '
+        + 'if [ -f "$T/theme.conf" ]; then cp "$T/theme.conf" "$C/kitty/theme.conf" && pkill -USR1 kitty; fi; '
+        + 'if [ -f "$T/border.lua" ]; then cp "$T/border.lua" "$C/hypr/theme.lua" && hyprctl eval "$(cat "$C/hypr/theme.lua")"; fi; '
+        + 'cp "$T/Theme.qml" "$3" && "$C/tmux/colors.sh" "$3"; '
+        + 'python3 "$C/quickshell/switcher/vscodium-sync.py" "$3" "$C/kitty/theme.conf"; '
+        + 'python3 "$C/quickshell/switcher/gtk-sync.py" "$3"; '
+        + 'python3 "$C/quickshell/switcher/icon-sync.py" "$3"; '
+        + 'python3 "$C/quickshell/switcher/obsidian-sync.py" "$3" "$HOME/Docs/Brain"',
+        "sh", root.themesDir, theme.name, Quickshell.shellPath("Theme.qml")]);
+
+    // Firefox runs separately so it can never break the chain above
+    Quickshell.execDetached(["sh", "-c",
+        'sleep 1; python3 "$HOME/.config/quickshell/switcher/firefox-sync.py" "$1" "$HOME/.config/kitty/theme.conf"',
+        "sh", Quickshell.shellPath("Theme.qml")]);
+
+    root.open = false;
     }
 
     // qs ipc call themes toggle
