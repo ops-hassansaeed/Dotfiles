@@ -48,4 +48,6 @@ cd
 mkdir -p Docs Pics Movies Music Downloads Projects
 git clone https://github.com/ops-hassansaeed/themes.git
 
+mkdir -p ~/Docs/Brain/
+cd ~/Dotfiles/.obsdian ~/Docs/Brain/
 yay -S --noconfirm --needed electron43
