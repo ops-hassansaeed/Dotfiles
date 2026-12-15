@@ -1,1 +1,1 @@
-hl.config({ general = { col = { active_border = "rgba(7aa2f7ee)", inactive_border = "rgba(414868aa)" } } })
+hl.config({ general = { col = { active_border = "rgba(8fb4deee)", inactive_border = "rgba(202329aa)" } } })

@@ -1,0 +1,3 @@
+#!/bin/bash
+
+hyprconnect daemon

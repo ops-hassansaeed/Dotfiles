@@ -1,0 +1,14 @@
+.theme-dark {
+  --background-primary: #0F1117;
+  --background-secondary: #181C25;
+  --text-normal: #E6E6E6;
+  --text-muted: #8A8F98;
+  --interactive-accent: #C131A3;
+}
+.theme-light {
+  --background-primary: #FFFFFF;
+  --background-secondary: #F2F2F2;
+  --text-normal: #1A1A1A;
+  --text-muted: #666666;
+  --interactive-accent: #3399FF;
+}

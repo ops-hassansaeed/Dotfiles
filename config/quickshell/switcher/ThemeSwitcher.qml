@@ -69,6 +69,7 @@ Scope {
     //   4. tmux status bar    -> ~/.config/tmux/colors.sh     (+ live reload if tmux is running)
     //   5. GTK4 / Nautilus    -> ~/.config/gtk-4.0/gtk.css    (built from Theme.qml by gtk-sync.py)
     //   6. Papirus folders    -> ~/.local/share/icons/QS-Papirus-{A,B} (icon-sync.py)
+    //   7. Obsidian snippet    -> ~/Docs/Brain/.obsidian/snippets/quickshell-theme.css (obsidian-sync.py)
     function apply(theme) {
       if (!theme) return;
         Quickshell.execDetached(["sh", "-c",
@@ -78,7 +79,8 @@ Scope {
             + 'cp "$T/Theme.qml" "$3" && "$C/tmux/colors.sh" "$3"; '
             + 'python3 "$C/quickshell/switcher/vscodium-sync.py" "$3" "$C/kitty/theme.conf"; '
             + 'python3 "$C/quickshell/switcher/gtk-sync.py" "$3"; '
-            + 'python3 "$C/quickshell/switcher/icon-sync.py" "$3"',
+            + 'python3 "$C/quickshell/switcher/icon-sync.py" "$3"; '
+            + 'python3 "$C/quickshell/switcher/obsidian-sync.py" "$3" "$HOME/Docs/Brain"',
             "sh", root.themesDir, theme.name, Quickshell.shellPath("Theme.qml")]);
         root.open = false;
     }

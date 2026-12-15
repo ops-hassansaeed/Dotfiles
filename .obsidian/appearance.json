@@ -1,0 +1,8 @@
+{
+  "showRibbon": false,
+  "cssTheme": "GitHub Theme",
+  "enabledCssSnippets": [
+    "quickshell-theme"
+  ],
+  "theme": "obsidian"
+}

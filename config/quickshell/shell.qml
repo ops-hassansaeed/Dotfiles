@@ -13,7 +13,8 @@ import qs.prayer
 import qs.brain
 
 ShellRoot {
-    Bar {}
+    LazyLoader { active: BarState.style === "classic"; Bar {} }
+    LazyLoader { active: BarState.style === "omarchy"; OmarchyBar {} }
     NotificationPopups {}
     NotificationCenter {}
     Launcher {}
