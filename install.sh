@@ -35,7 +35,9 @@ yay -S --noconfirm --needed fastfetch bun ufw udiskie python-pipx python-pywal16
 yay -S --needed --noconfirm sddm qt6-declarative qt6-5compat qt6-svg \
   qt6-multimedia qt6-multimedia-ffmpeg gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly
 
-curl -sSL https://raw.githubusercontent.com/TheToex/hyprconnect/main/install.sh | bash
+./make.sh -y
+
+#curl -sSL https://raw.githubusercontent.com/TheToex/hyprconnect/main/install.sh | bash
 
 # Login manager (takes effect on next boot)
 if [[ ! -e /etc/systemd/system/display-manager.service ]]; then
@@ -47,7 +49,6 @@ fi
 cd
 mkdir -p Docs Pics Movies Music Downloads Projects
 git clone https://github.com/ops-hassansaeed/themes.git
-
 mkdir -p ~/Docs/Brain/
 cd ~/Dotfiles/.obsdian ~/Docs/Brain/
 yay -S --noconfirm --needed electron43
